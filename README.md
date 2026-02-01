@@ -21,7 +21,7 @@ npm install -g aristid
 ### Local Build
 ```bash
 # Clone the repository
-git clone <repo-url>
+git clone https://github.com/johanlabs/aristid
 cd aristid
 
 # Install dependencies and build
