@@ -1,0 +1,6 @@
+contexts:
+  global:
+    - core
+    - src
+    - scripts
+    - index.js

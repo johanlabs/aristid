@@ -1,0 +1,23 @@
+{
+  "name": "aristid",
+  "version": "1.0.0",
+  "description": "Motor de compressão gramatical baseado em L-Systems",
+  "main": "src/cli.js",
+  "bin": {
+    "aristid": "src/cli.js"
+  },
+  "scripts": {
+    "build": "napi build --platform --release --cargo-cwd ./core",
+    "build:debug": "napi build --platform --cargo-cwd ./core",
+    "benchmark": "node scripts/benchmark.js",
+    "install-menu": "node ./scripts/install-menu.js",
+    "uninstall-menu": "node ./scripts/uninstall-menu.js"
+  },
+  "devDependencies": {
+    "@napi-rs/cli": "^2.18.4"
+  },
+  "dependencies": {
+    "@napi-rs/wasm-runtime": "^0.2.4"
+  },
+  "license": "MIT"
+}
